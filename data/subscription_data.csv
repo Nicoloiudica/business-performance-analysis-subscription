@@ -1,0 +1,16 @@
+Customer_ID,Country,Acquisition_Channel,Signup_Date,Subscription_Plan,Monthly_Revenue,Status,Marketing_Cost
+C001,Italy,Organic,2024-01-15,Basic,19,Active,0
+C002,Germany,Paid,2024-01-20,Pro,39,Active,120
+C003,Spain,Paid,2024-02-02,Basic,19,Churned,120
+C004,France,Referral,2024-02-10,Pro,39,Active,30
+C005,Italy,Paid,2024-02-18,Pro,39,Churned,120
+C006,Portugal,Organic,2024-03-01,Basic,19,Active,0
+C007,Germany,Paid,2024-03-05,Basic,19,Active,120
+C008,France,Referral,2024-03-12,Pro,39,Active,30
+C009,Spain,Paid,2024-03-18,Pro,39,Churned,120
+C010,Italy,Organic,2024-03-22,Basic,19,Active,0
+C011,Portugal,Paid,2024-04-02,Pro,39,Active,120
+C012,France,Organic,2024-04-10,Basic,19,Active,0
+C013,Germany,Paid,2024-04-15,Pro,39,Churned,120
+C014,Spain,Referral,2024-04-20,Basic,19,Active,30
+C015,Italy,Paid,2024-04-28,Pro,39,Active,120
