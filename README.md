@@ -1,7 +1,5 @@
 # Business Performance Analysis — Subscription Company
 
-*(Application Project: Business / Data Analyst — Turtles)*
-
 ## Overview
 
 This project presents a **business performance analysis** for a subscription-based digital company.
